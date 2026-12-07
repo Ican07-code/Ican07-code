@@ -1,4 +1,5 @@
-<p align="center"><img src="./logo.jpg" alt="Logotipo" width="400"></p>
+![Logotipo](./logo.jpg)
+
 # Hey, I'm Ican78
 
 * I am a software developer.
